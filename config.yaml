@@ -1,0 +1,42 @@
+country: "CO"
+currency: "COP"
+
+core_crops:
+  - name: "Maíz"
+    aliases: ["maiz", "maíz", "corn"]
+  - name: "Arroz"
+    aliases: ["arroz", "rice"]
+  - name: "Algodón"
+    aliases: ["algodon", "algodón", "cotton"]
+  - name: "Soja"
+    aliases: ["soya", "soja", "soybean"]
+
+regions:
+  - name: "Antioquia"
+    lat: 6.2442
+    lon: -75.5812
+  - name: "Cundinamarca"
+    lat: 4.7110
+    lon: -74.0721
+  - name: "Valle del Cauca"
+    lat: 3.4516
+    lon: -76.5320
+  - name: "Santander"
+    lat: 7.1193
+    lon: -73.1227
+  - name: "Meta"
+    lat: 4.1420
+    lon: -73.6266
+
+price_sources:
+  - name: "SIPSA_DANE"
+    type: "sipsa"
+    enabled: true
+  - name: "AGRONET"
+    type: "agronet"
+    enabled: false
+
+weather_source:
+  name: "OPEN_METEO"
+  enabled: true
+  
